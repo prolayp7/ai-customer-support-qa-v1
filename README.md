@@ -1,4 +1,4 @@
-# AI Customer Support Quality & Compliance Platform
+# AI Customer Support Quality & Compliance Platform V1 - Single Tenant
 
 ## Project Overview
 
